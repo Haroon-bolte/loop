@@ -1,0 +1,37 @@
+{
+  "name": "incident-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.22.3",
+    "react-hook-form": "^7.51.5",
+    "@hookform/resolvers": "^3.6.2",
+    "@tanstack/react-query": "^5.51.23",
+    "axios": "^1.7.2",
+    "socket.io-client": "^4.7.5",
+    "react-hot-toast": "^2.4.1",
+    "lucide-react": "^0.394.0",
+    "zod": "^3.23.8",
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^2.3.0",
+    "zustand": "^4.5.2",
+    "@monaco-editor/react": "^4.6.0"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "tailwindcss": "^3.4.4",
+    "postcss": "^8.4.38",
+    "autoprefixer": "^10.4.19",
+    "react-scripts": "5.0.1",
+    "typescript": "^4.9.5"
+  }
+}
